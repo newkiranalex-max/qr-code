@@ -1,0 +1,16 @@
+input {
+  display: block;
+  width: 150px;
+  margin: 0 auto;
+}
+
+button {
+  display: block;
+  width: 150px;
+  margin: 0 auto;
+}
+
+.qr {
+  display: block;
+  margin: 0 auto;
+}
